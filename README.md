@@ -15,7 +15,7 @@
 
 [![Rodrigo-LifeCTI's GitHub stats](https://gitshine.com/card/Rodrigo-LifeCTI?theme=night)](https://gitshine.com/stats/Rodrigo-LifeCTI)
 
-[![Rodrigo-LifeCTI's GitHub badges](https://gitshine.com/badges/Rodrigo-LifeCTI?theme=night)](https://gitshine.com/stats/Rodrigo-LifeCTI#badges)
+[![Rodrigo-LifeCTI's GitHub stats](https://gitshine.com/card/Rodrigo-LifeCTI?theme=night&layout=snake)](https://gitshine.com/stats/Rodrigo-LifeCTI)
 
 See my year on GitHub: [Rodrigo-LifeCTI's GitHub Wrapped](https://gitshine.com/wrapped/Rodrigo-LifeCTI)
 
