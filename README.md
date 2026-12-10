@@ -5,7 +5,7 @@
 - 🔭 Estou trabalhando em um chat bot para atendimento ao criente
 - 🌱 Estou aprendendo PHP
 - 💬 Pergunte-me sobre Python, desempenho, automações e banco de dados
-- ⚡ Fun fact: Estou criando uma SaaS que está sendo o meu Projeto de Comclusão de Curso.
+- ⚡ Fun fact: Estou criando uma Plataforma SaaS que está sendo o meu Projeto de Comclusão de Curso.
 
 ## Tech I use
 
